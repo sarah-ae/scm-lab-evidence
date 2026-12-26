@@ -6,17 +6,17 @@
 
 |---|---|
 
-| Change request / Issue | To be completed |
+| Change request / Issue | #1 https://github.com/sarah-ae/scm-lab-evidence/issues/1 |
 
-| Branch | To be completed |
+| Branch | issue-1-traceability-template |
 
-| Pull request | To be completed |
+| Pull request | #1 https://github.com/sarah-ae/scm-lab-evidence/pull/1 |
 
-| Reviewer / review evidence | To be completed |
+| Reviewer / review evidence | sarah-ae, self-review (Comment), 2026-12-26, https://github.com/sarah-ae/scm-lab-evidence/pull/2#discussion\_r5058381170 |
 
-| Merge result | To be completed |
+| Merge result | Merged into main, merge commit 2, 2026-12-26 |
 
-| Affected files | To be completed |
+| Affected files | session2/traceability-note.md |
 
-| Verification | To be completed |
+| Verification | Verified that the file exists on main, contains all required fields and satisfies the Issue acceptance criteria. Confirmed that the Issue was closed by the merged pull request. |
 
